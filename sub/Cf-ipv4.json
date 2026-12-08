@@ -1,352 +1,352 @@
 [
   {
-    "colo": "IAD",
-    "ip": "104.20.6.88",
-    "latency": 104,
+    "colo": "LAX",
+    "ip": "162.159.243.68",
+    "latency": 85,
     "line": "CF",
     "loss": 0,
     "node": "NETCUP",
     "speed": 0,
-    "time": "2026-12-08 05:57:35"
+    "time": "2026-12-08 19:18:04"
   },
   {
-    "colo": "IAD",
-    "ip": "8.6.112.209",
-    "latency": 106,
+    "colo": "LAX",
+    "ip": "8.6.112.203",
+    "latency": 85,
     "line": "CF",
     "loss": 0,
     "node": "NETCUP",
     "speed": 0,
-    "time": "2026-12-08 05:57:35"
+    "time": "2026-12-08 19:18:04"
   },
   {
-    "colo": "IAD",
-    "ip": "104.17.148.135",
-    "latency": 108,
+    "colo": "LAX",
+    "ip": "8.6.112.33",
+    "latency": 89,
     "line": "CF",
     "loss": 0,
     "node": "NETCUP",
     "speed": 0,
-    "time": "2026-12-08 05:57:35"
+    "time": "2026-12-08 19:18:04"
   },
   {
-    "colo": "IAD",
-    "ip": "162.159.193.96",
-    "latency": 109,
+    "colo": "LAX",
+    "ip": "104.17.148.104",
+    "latency": 89,
     "line": "CF",
     "loss": 0,
     "node": "NETCUP",
     "speed": 0,
-    "time": "2026-12-08 05:57:35"
+    "time": "2026-12-08 19:18:04"
   },
   {
-    "colo": "IAD",
-    "ip": "104.20.6.182",
-    "latency": 109,
+    "colo": "LAX",
+    "ip": "162.159.195.9",
+    "latency": 90,
     "line": "CF",
     "loss": 0,
     "node": "NETCUP",
     "speed": 0,
-    "time": "2026-12-08 05:57:35"
+    "time": "2026-12-08 19:18:04"
   },
   {
-    "colo": "IAD",
-    "ip": "141.101.115.90",
+    "colo": "LAX",
+    "ip": "188.114.96.104",
+    "latency": 91,
+    "line": "CF",
+    "loss": 0,
+    "node": "NETCUP",
+    "speed": 0,
+    "time": "2026-12-08 19:18:04"
+  },
+  {
+    "colo": "LAX",
+    "ip": "104.16.148.252",
+    "latency": 100,
+    "line": "CF",
+    "loss": 0,
+    "node": "NETCUP",
+    "speed": 0,
+    "time": "2026-12-08 19:18:04"
+  },
+  {
+    "colo": "LAX",
+    "ip": "104.27.196.133",
+    "latency": 101,
+    "line": "CF",
+    "loss": 0,
+    "node": "NETCUP",
+    "speed": 0,
+    "time": "2026-12-08 19:18:04"
+  },
+  {
+    "colo": "LAX",
+    "ip": "104.19.220.20",
+    "latency": 103,
+    "line": "CF",
+    "loss": 0,
+    "node": "NETCUP",
+    "speed": 0,
+    "time": "2026-12-08 19:18:04"
+  },
+  {
+    "colo": "LAX",
+    "ip": "190.93.247.150",
+    "latency": 107,
+    "line": "CF",
+    "loss": 0,
+    "node": "NETCUP",
+    "speed": 0,
+    "time": "2026-12-08 19:18:04"
+  },
+  {
+    "colo": "LAX",
+    "ip": "104.20.29.249",
+    "latency": 107,
+    "line": "CF",
+    "loss": 0,
+    "node": "NETCUP",
+    "speed": 0,
+    "time": "2026-12-08 19:18:04"
+  },
+  {
+    "colo": "LAX",
+    "ip": "104.17.222.232",
     "latency": 111,
     "line": "CF",
     "loss": 0,
     "node": "NETCUP",
     "speed": 0,
-    "time": "2026-12-08 05:57:35"
+    "time": "2026-12-08 19:18:04"
   },
   {
-    "colo": "IAD",
-    "ip": "188.114.96.165",
-    "latency": 112,
+    "colo": "LAX",
+    "ip": "104.20.6.116",
+    "latency": 111,
     "line": "CF",
     "loss": 0,
     "node": "NETCUP",
     "speed": 0,
-    "time": "2026-12-08 05:57:35"
+    "time": "2026-12-08 19:18:04"
   },
   {
-    "colo": "IAD",
-    "ip": "8.6.112.123",
-    "latency": 112,
+    "colo": "LAX",
+    "ip": "8.6.112.15",
+    "latency": 111,
     "line": "CF",
     "loss": 0,
     "node": "NETCUP",
     "speed": 0,
-    "time": "2026-12-08 05:57:35"
+    "time": "2026-12-08 19:18:04"
   },
   {
-    "colo": "IAD",
-    "ip": "104.20.29.168",
+    "colo": "LAX",
+    "ip": "188.114.97.195",
+    "latency": 113,
+    "line": "CF",
+    "loss": 0,
+    "node": "NETCUP",
+    "speed": 0,
+    "time": "2026-12-08 19:18:04"
+  },
+  {
+    "colo": "LAX",
+    "ip": "104.26.4.167",
+    "latency": 113,
+    "line": "CF",
+    "loss": 0,
+    "node": "NETCUP",
+    "speed": 0,
+    "time": "2026-12-08 19:18:04"
+  },
+  {
+    "colo": "LAX",
+    "ip": "162.159.195.121",
+    "latency": 113,
+    "line": "CF",
+    "loss": 0,
+    "node": "NETCUP",
+    "speed": 0,
+    "time": "2026-12-08 19:18:04"
+  },
+  {
+    "colo": "LAX",
+    "ip": "162.159.195.135",
+    "latency": 114,
+    "line": "CF",
+    "loss": 0,
+    "node": "NETCUP",
+    "speed": 0,
+    "time": "2026-12-08 19:18:04"
+  },
+  {
+    "colo": "LAX",
+    "ip": "188.114.97.143",
+    "latency": 114,
+    "line": "CF",
+    "loss": 0,
+    "node": "NETCUP",
+    "speed": 0,
+    "time": "2026-12-08 19:18:04"
+  },
+  {
+    "colo": "LAX",
+    "ip": "188.114.98.24",
+    "latency": 114,
+    "line": "CF",
+    "loss": 0,
+    "node": "NETCUP",
+    "speed": 0,
+    "time": "2026-12-08 19:18:04"
+  },
+  {
+    "colo": "LAX",
+    "ip": "162.159.195.87",
+    "latency": 114,
+    "line": "CF",
+    "loss": 0,
+    "node": "NETCUP",
+    "speed": 0,
+    "time": "2026-12-08 19:18:04"
+  },
+  {
+    "colo": "LAX",
+    "ip": "8.6.112.183",
+    "latency": 114,
+    "line": "CF",
+    "loss": 0,
+    "node": "NETCUP",
+    "speed": 0,
+    "time": "2026-12-08 19:18:04"
+  },
+  {
+    "colo": "LAX",
+    "ip": "172.67.158.171",
     "latency": 115,
     "line": "CF",
     "loss": 0,
     "node": "NETCUP",
     "speed": 0,
-    "time": "2026-12-08 05:57:35"
+    "time": "2026-12-08 19:18:04"
   },
   {
-    "colo": "IAD",
-    "ip": "162.159.193.208",
+    "colo": "LAX",
+    "ip": "162.159.46.182",
+    "latency": 115,
+    "line": "CF",
+    "loss": 0,
+    "node": "NETCUP",
+    "speed": 0,
+    "time": "2026-12-08 19:18:04"
+  },
+  {
+    "colo": "LAX",
+    "ip": "172.67.69.98",
+    "latency": 116,
+    "line": "CF",
+    "loss": 0,
+    "node": "NETCUP",
+    "speed": 0,
+    "time": "2026-12-08 19:18:04"
+  },
+  {
+    "colo": "LAX",
+    "ip": "172.64.146.134",
+    "latency": 116,
+    "line": "CF",
+    "loss": 0,
+    "node": "NETCUP",
+    "speed": 0,
+    "time": "2026-12-08 19:18:04"
+  },
+  {
+    "colo": "LAX",
+    "ip": "172.67.138.14",
+    "latency": 116,
+    "line": "CF",
+    "loss": 0,
+    "node": "NETCUP",
+    "speed": 0,
+    "time": "2026-12-08 19:18:04"
+  },
+  {
+    "colo": "LAX",
+    "ip": "104.16.140.56",
+    "latency": 116,
+    "line": "CF",
+    "loss": 0,
+    "node": "NETCUP",
+    "speed": 0,
+    "time": "2026-12-08 19:18:04"
+  },
+  {
+    "colo": "LAX",
+    "ip": "104.20.6.133",
+    "latency": 116,
+    "line": "CF",
+    "loss": 0,
+    "node": "NETCUP",
+    "speed": 0,
+    "time": "2026-12-08 19:18:04"
+  },
+  {
+    "colo": "LAX",
+    "ip": "188.114.98.23",
+    "latency": 116,
+    "line": "CF",
+    "loss": 0,
+    "node": "NETCUP",
+    "speed": 0,
+    "time": "2026-12-08 19:18:04"
+  },
+  {
+    "colo": "LAX",
+    "ip": "188.114.96.73",
+    "latency": 116,
+    "line": "CF",
+    "loss": 0,
+    "node": "NETCUP",
+    "speed": 0,
+    "time": "2026-12-08 19:18:04"
+  },
+  {
+    "colo": "LAX",
+    "ip": "172.64.146.48",
     "latency": 117,
     "line": "CF",
     "loss": 0,
     "node": "NETCUP",
     "speed": 0,
-    "time": "2026-12-08 05:57:35"
+    "time": "2026-12-08 19:18:04"
   },
   {
-    "colo": "IAD",
-    "ip": "8.6.112.162",
+    "colo": "LAX",
+    "ip": "162.159.243.122",
     "latency": 117,
     "line": "CF",
     "loss": 0,
     "node": "NETCUP",
     "speed": 0,
-    "time": "2026-12-08 05:57:35"
+    "time": "2026-12-08 19:18:04"
   },
   {
-    "colo": "IAD",
-    "ip": "104.26.4.42",
-    "latency": 122,
+    "colo": "LAX",
+    "ip": "104.16.0.185",
+    "latency": 117,
     "line": "CF",
     "loss": 0,
     "node": "NETCUP",
     "speed": 0,
-    "time": "2026-12-08 05:57:35"
+    "time": "2026-12-08 19:18:04"
   },
   {
-    "colo": "IAD",
-    "ip": "172.66.147.119",
-    "latency": 122,
+    "colo": "LAX",
+    "ip": "104.16.92.109",
+    "latency": 117,
     "line": "CF",
     "loss": 0,
     "node": "NETCUP",
     "speed": 0,
-    "time": "2026-12-08 05:57:35"
-  },
-  {
-    "colo": "IAD",
-    "ip": "104.18.79.96",
-    "latency": 124,
-    "line": "CF",
-    "loss": 0,
-    "node": "NETCUP",
-    "speed": 0,
-    "time": "2026-12-08 05:57:35"
-  },
-  {
-    "colo": "IAD",
-    "ip": "104.16.147.196",
-    "latency": 125,
-    "line": "CF",
-    "loss": 0,
-    "node": "NETCUP",
-    "speed": 0,
-    "time": "2026-12-08 05:57:35"
-  },
-  {
-    "colo": "IAD",
-    "ip": "162.159.195.105",
-    "latency": 126,
-    "line": "CF",
-    "loss": 0,
-    "node": "NETCUP",
-    "speed": 0,
-    "time": "2026-12-08 05:57:35"
-  },
-  {
-    "colo": "IAD",
-    "ip": "162.159.193.138",
-    "latency": 126,
-    "line": "CF",
-    "loss": 0,
-    "node": "NETCUP",
-    "speed": 0,
-    "time": "2026-12-08 05:57:35"
-  },
-  {
-    "colo": "IAD",
-    "ip": "104.19.220.215",
-    "latency": 127,
-    "line": "CF",
-    "loss": 0,
-    "node": "NETCUP",
-    "speed": 0,
-    "time": "2026-12-08 05:57:35"
-  },
-  {
-    "colo": "IAD",
-    "ip": "190.93.247.144",
-    "latency": 127,
-    "line": "CF",
-    "loss": 0,
-    "node": "NETCUP",
-    "speed": 0,
-    "time": "2026-12-08 05:57:35"
-  },
-  {
-    "colo": "IAD",
-    "ip": "141.101.115.87",
-    "latency": 127,
-    "line": "CF",
-    "loss": 0,
-    "node": "NETCUP",
-    "speed": 0,
-    "time": "2026-12-08 05:57:35"
-  },
-  {
-    "colo": "IAD",
-    "ip": "104.19.220.7",
-    "latency": 128,
-    "line": "CF",
-    "loss": 0,
-    "node": "NETCUP",
-    "speed": 0,
-    "time": "2026-12-08 05:57:35"
-  },
-  {
-    "colo": "IAD",
-    "ip": "188.114.96.9",
-    "latency": 129,
-    "line": "CF",
-    "loss": 0,
-    "node": "NETCUP",
-    "speed": 0,
-    "time": "2026-12-08 05:57:35"
-  },
-  {
-    "colo": "IAD",
-    "ip": "188.114.96.127",
-    "latency": 129,
-    "line": "CF",
-    "loss": 0,
-    "node": "NETCUP",
-    "speed": 0,
-    "time": "2026-12-08 05:57:35"
-  },
-  {
-    "colo": "IAD",
-    "ip": "141.101.115.55",
-    "latency": 129,
-    "line": "CF",
-    "loss": 0,
-    "node": "NETCUP",
-    "speed": 0,
-    "time": "2026-12-08 05:57:35"
-  },
-  {
-    "colo": "IAD",
-    "ip": "104.16.0.183",
-    "latency": 130,
-    "line": "CF",
-    "loss": 0,
-    "node": "NETCUP",
-    "speed": 0,
-    "time": "2026-12-08 05:57:35"
-  },
-  {
-    "colo": "IAD",
-    "ip": "104.17.222.165",
-    "latency": 130,
-    "line": "CF",
-    "loss": 0,
-    "node": "NETCUP",
-    "speed": 0,
-    "time": "2026-12-08 05:57:35"
-  },
-  {
-    "colo": "IAD",
-    "ip": "190.93.245.164",
-    "latency": 130,
-    "line": "CF",
-    "loss": 0,
-    "node": "NETCUP",
-    "speed": 0,
-    "time": "2026-12-08 05:57:35"
-  },
-  {
-    "colo": "IAD",
-    "ip": "188.114.98.78",
-    "latency": 130,
-    "line": "CF",
-    "loss": 0,
-    "node": "NETCUP",
-    "speed": 0,
-    "time": "2026-12-08 05:57:35"
-  },
-  {
-    "colo": "IAD",
-    "ip": "104.16.148.133",
-    "latency": 130,
-    "line": "CF",
-    "loss": 0,
-    "node": "NETCUP",
-    "speed": 0,
-    "time": "2026-12-08 05:57:35"
-  },
-  {
-    "colo": "IAD",
-    "ip": "104.16.148.158",
-    "latency": 130,
-    "line": "CF",
-    "loss": 0,
-    "node": "NETCUP",
-    "speed": 0,
-    "time": "2026-12-08 05:57:35"
-  },
-  {
-    "colo": "IAD",
-    "ip": "104.26.4.190",
-    "latency": 131,
-    "line": "CF",
-    "loss": 0,
-    "node": "NETCUP",
-    "speed": 0,
-    "time": "2026-12-08 05:57:35"
-  },
-  {
-    "colo": "IAD",
-    "ip": "172.66.147.20",
-    "latency": 132,
-    "line": "CF",
-    "loss": 0,
-    "node": "NETCUP",
-    "speed": 0,
-    "time": "2026-12-08 05:57:35"
-  },
-  {
-    "colo": "IAD",
-    "ip": "104.16.148.31",
-    "latency": 132,
-    "line": "CF",
-    "loss": 0,
-    "node": "NETCUP",
-    "speed": 0,
-    "time": "2026-12-08 05:57:35"
-  },
-  {
-    "colo": "IAD",
-    "ip": "188.114.99.156",
-    "latency": 133,
-    "line": "CF",
-    "loss": 0,
-    "node": "NETCUP",
-    "speed": 0,
-    "time": "2026-12-08 05:57:35"
-  },
-  {
-    "colo": "IAD",
-    "ip": "104.16.92.82",
-    "latency": 133,
-    "line": "CF",
-    "loss": 0,
-    "node": "NETCUP",
-    "speed": 0,
-    "time": "2026-12-08 05:57:35"
+    "time": "2026-12-08 19:18:04"
   }
 ]
