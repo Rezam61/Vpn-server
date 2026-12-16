@@ -1,52 +1,52 @@
 [
   {
     "colo": "Default",
-    "ip": "2803:f800:5576:9c77:379:2a25:a580:10c7",
+    "ip": "2a06:98c1:211a:bf51:2da0:edeb:1f73:a3af",
     "latency": 0,
     "line": "CF",
     "loss": 0,
     "node": "Diana",
     "speed": 0,
-    "time": "2026-12-15 23:15:48"
+    "time": "2026-12-16 12:47:46"
   },
   {
     "colo": "Default",
-    "ip": "2803:f800:35b3:9eb8:9a3c:f82e:672e:dde0",
+    "ip": "2400:cb00:eb50:aa07:2912:6573:4be2:bd3",
     "latency": 0,
     "line": "CF",
     "loss": 0,
     "node": "Diana",
     "speed": 0,
-    "time": "2026-12-15 23:15:48"
+    "time": "2026-12-16 12:47:46"
   },
   {
     "colo": "Default",
-    "ip": "2c0f:f248:5eb:f15f:76bf:d8ee:f014:4c80",
+    "ip": "2c0f:f248:32fb:e580:466:b632:f976:8b24",
     "latency": 0,
     "line": "CF",
     "loss": 0,
     "node": "Diana",
     "speed": 0,
-    "time": "2026-12-15 23:15:48"
+    "time": "2026-12-16 12:47:46"
   },
   {
     "colo": "Default",
-    "ip": "2a06:98c0:b5f2:e74d:9bed:688c:e1cf:4486",
+    "ip": "2606:4700:63cf:61a1:9502:274:8e35:70ab",
     "latency": 0,
     "line": "CF",
     "loss": 0,
     "node": "Diana",
     "speed": 0,
-    "time": "2026-12-15 23:15:48"
+    "time": "2026-12-16 12:47:46"
   },
   {
     "colo": "Default",
-    "ip": "2c0f:f248:88a0:34c9:e1f1:db58:beb4:9167",
+    "ip": "2606:4700:6df1:e9e7:4ca1:2516:b054:c5ab",
     "latency": 0,
     "line": "CF",
     "loss": 0,
     "node": "Diana",
     "speed": 0,
-    "time": "2026-12-15 23:15:48"
+    "time": "2026-12-16 12:47:46"
   }
 ]
