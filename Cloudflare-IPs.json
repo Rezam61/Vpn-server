@@ -2,405 +2,405 @@
   "ipv4": [
     {
       "colo": "MSP",
-      "ip": "8.6.112.121",
-      "latency": 72,
+      "ip": "172.67.138.177",
+      "latency": 99,
       "line": "CF",
       "loss": 0,
       "node": "NETCUP",
       "speed": 0,
-      "time": "2026-12-29 06:38:40"
+      "time": "2026-12-29 16:26:58"
     },
     {
       "colo": "MSP",
-      "ip": "104.16.0.248",
-      "latency": 75,
+      "ip": "190.93.247.36",
+      "latency": 99,
       "line": "CF",
       "loss": 0,
       "node": "NETCUP",
       "speed": 0,
-      "time": "2026-12-29 06:38:40"
+      "time": "2026-12-29 16:26:58"
     },
     {
       "colo": "MSP",
-      "ip": "104.27.196.93",
-      "latency": 75,
+      "ip": "104.20.6.73",
+      "latency": 103,
       "line": "CF",
       "loss": 0,
       "node": "NETCUP",
       "speed": 0,
-      "time": "2026-12-29 06:38:40"
+      "time": "2026-12-29 16:26:58"
     },
     {
       "colo": "MSP",
-      "ip": "188.114.98.176",
-      "latency": 77,
+      "ip": "190.93.245.189",
+      "latency": 103,
       "line": "CF",
       "loss": 0,
       "node": "NETCUP",
       "speed": 0,
-      "time": "2026-12-29 06:38:40"
+      "time": "2026-12-29 16:26:58"
     },
     {
       "colo": "MSP",
-      "ip": "104.26.4.77",
-      "latency": 77,
+      "ip": "190.93.245.200",
+      "latency": 103,
       "line": "CF",
       "loss": 0,
       "node": "NETCUP",
       "speed": 0,
-      "time": "2026-12-29 06:38:40"
+      "time": "2026-12-29 16:26:58"
     },
     {
       "colo": "MSP",
-      "ip": "172.67.69.36",
-      "latency": 79,
+      "ip": "104.17.121.3",
+      "latency": 104,
       "line": "CF",
       "loss": 0,
       "node": "NETCUP",
       "speed": 0,
-      "time": "2026-12-29 06:38:40"
+      "time": "2026-12-29 16:26:58"
     },
     {
       "colo": "MSP",
-      "ip": "172.66.147.224",
-      "latency": 79,
+      "ip": "190.93.245.186",
+      "latency": 110,
       "line": "CF",
       "loss": 0,
       "node": "NETCUP",
       "speed": 0,
-      "time": "2026-12-29 06:38:40"
+      "time": "2026-12-29 16:26:58"
     },
     {
       "colo": "MSP",
-      "ip": "162.159.46.103",
-      "latency": 79,
+      "ip": "190.93.245.6",
+      "latency": 110,
       "line": "CF",
       "loss": 0,
       "node": "NETCUP",
       "speed": 0,
-      "time": "2026-12-29 06:38:40"
+      "time": "2026-12-29 16:26:58"
     },
     {
       "colo": "MSP",
-      "ip": "104.18.79.14",
-      "latency": 79,
+      "ip": "172.67.138.222",
+      "latency": 110,
       "line": "CF",
       "loss": 0,
       "node": "NETCUP",
       "speed": 0,
-      "time": "2026-12-29 06:38:40"
+      "time": "2026-12-29 16:26:58"
     },
     {
       "colo": "MSP",
-      "ip": "104.26.4.158",
-      "latency": 79,
+      "ip": "190.93.245.210",
+      "latency": 111,
       "line": "CF",
       "loss": 0,
       "node": "NETCUP",
       "speed": 0,
-      "time": "2026-12-29 06:38:40"
+      "time": "2026-12-29 16:26:58"
     },
     {
       "colo": "MSP",
-      "ip": "162.159.193.232",
-      "latency": 80,
+      "ip": "190.93.245.110",
+      "latency": 111,
       "line": "CF",
       "loss": 0,
       "node": "NETCUP",
       "speed": 0,
-      "time": "2026-12-29 06:38:40"
+      "time": "2026-12-29 16:26:58"
     },
     {
       "colo": "MSP",
-      "ip": "104.17.148.56",
-      "latency": 80,
+      "ip": "188.114.98.225",
+      "latency": 113,
       "line": "CF",
       "loss": 0,
       "node": "NETCUP",
       "speed": 0,
-      "time": "2026-12-29 06:38:40"
+      "time": "2026-12-29 16:26:58"
     },
     {
       "colo": "MSP",
-      "ip": "104.19.220.63",
-      "latency": 81,
+      "ip": "172.66.147.41",
+      "latency": 116,
       "line": "CF",
       "loss": 0,
       "node": "NETCUP",
       "speed": 0,
-      "time": "2026-12-29 06:38:40"
+      "time": "2026-12-29 16:26:58"
     },
     {
       "colo": "MSP",
-      "ip": "188.114.97.248",
-      "latency": 82,
+      "ip": "104.16.148.173",
+      "latency": 116,
       "line": "CF",
       "loss": 0,
       "node": "NETCUP",
       "speed": 0,
-      "time": "2026-12-29 06:38:40"
+      "time": "2026-12-29 16:26:58"
     },
     {
       "colo": "MSP",
-      "ip": "8.6.112.77",
-      "latency": 82,
+      "ip": "190.93.245.220",
+      "latency": 116,
       "line": "CF",
       "loss": 0,
       "node": "NETCUP",
       "speed": 0,
-      "time": "2026-12-29 06:38:40"
+      "time": "2026-12-29 16:26:58"
     },
     {
       "colo": "MSP",
-      "ip": "104.20.6.7",
-      "latency": 83,
+      "ip": "188.114.97.65",
+      "latency": 116,
       "line": "CF",
       "loss": 0,
       "node": "NETCUP",
       "speed": 0,
-      "time": "2026-12-29 06:38:40"
+      "time": "2026-12-29 16:26:58"
     },
     {
       "colo": "MSP",
-      "ip": "104.19.220.9",
-      "latency": 83,
+      "ip": "104.20.29.227",
+      "latency": 117,
       "line": "CF",
       "loss": 0,
       "node": "NETCUP",
       "speed": 0,
-      "time": "2026-12-29 06:38:40"
+      "time": "2026-12-29 16:26:58"
     },
     {
       "colo": "MSP",
-      "ip": "104.26.4.231",
-      "latency": 83,
+      "ip": "188.114.98.21",
+      "latency": 117,
       "line": "CF",
       "loss": 0,
       "node": "NETCUP",
       "speed": 0,
-      "time": "2026-12-29 06:38:40"
+      "time": "2026-12-29 16:26:58"
     },
     {
       "colo": "MSP",
-      "ip": "104.16.0.32",
-      "latency": 83,
+      "ip": "188.114.98.170",
+      "latency": 117,
       "line": "CF",
       "loss": 0,
       "node": "NETCUP",
       "speed": 0,
-      "time": "2026-12-29 06:38:40"
+      "time": "2026-12-29 16:26:58"
     },
     {
       "colo": "MSP",
-      "ip": "162.159.46.44",
-      "latency": 84,
+      "ip": "162.159.193.253",
+      "latency": 117,
       "line": "CF",
       "loss": 0,
       "node": "NETCUP",
       "speed": 0,
-      "time": "2026-12-29 06:38:40"
+      "time": "2026-12-29 16:26:58"
     },
     {
       "colo": "MSP",
-      "ip": "188.114.98.135",
-      "latency": 84,
+      "ip": "188.114.98.33",
+      "latency": 118,
       "line": "CF",
       "loss": 0,
       "node": "NETCUP",
       "speed": 0,
-      "time": "2026-12-29 06:38:40"
+      "time": "2026-12-29 16:26:58"
     },
     {
       "colo": "MSP",
-      "ip": "104.17.121.164",
-      "latency": 84,
+      "ip": "104.16.0.148",
+      "latency": 118,
       "line": "CF",
       "loss": 0,
       "node": "NETCUP",
       "speed": 0,
-      "time": "2026-12-29 06:38:40"
+      "time": "2026-12-29 16:26:58"
     },
     {
       "colo": "MSP",
-      "ip": "104.16.0.49",
-      "latency": 86,
+      "ip": "188.114.98.186",
+      "latency": 119,
       "line": "CF",
       "loss": 0,
       "node": "NETCUP",
       "speed": 0,
-      "time": "2026-12-29 06:38:40"
+      "time": "2026-12-29 16:26:58"
     },
     {
       "colo": "MSP",
-      "ip": "104.16.148.79",
-      "latency": 86,
+      "ip": "172.66.147.34",
+      "latency": 119,
       "line": "CF",
       "loss": 0,
       "node": "NETCUP",
       "speed": 0,
-      "time": "2026-12-29 06:38:40"
+      "time": "2026-12-29 16:26:58"
     },
     {
       "colo": "MSP",
-      "ip": "104.16.140.243",
-      "latency": 86,
+      "ip": "188.114.96.68",
+      "latency": 119,
       "line": "CF",
       "loss": 0,
       "node": "NETCUP",
       "speed": 0,
-      "time": "2026-12-29 06:38:40"
+      "time": "2026-12-29 16:26:58"
     },
     {
       "colo": "MSP",
-      "ip": "104.17.222.66",
-      "latency": 87,
+      "ip": "104.17.222.84",
+      "latency": 119,
       "line": "CF",
       "loss": 0,
       "node": "NETCUP",
       "speed": 0,
-      "time": "2026-12-29 06:38:40"
+      "time": "2026-12-29 16:26:58"
     },
     {
       "colo": "MSP",
-      "ip": "188.114.96.77",
-      "latency": 87,
+      "ip": "104.17.222.96",
+      "latency": 119,
       "line": "CF",
       "loss": 0,
       "node": "NETCUP",
       "speed": 0,
-      "time": "2026-12-29 06:38:40"
+      "time": "2026-12-29 16:26:58"
     },
     {
       "colo": "MSP",
-      "ip": "104.17.121.103",
-      "latency": 87,
+      "ip": "104.17.222.184",
+      "latency": 119,
       "line": "CF",
       "loss": 0,
       "node": "NETCUP",
       "speed": 0,
-      "time": "2026-12-29 06:38:40"
+      "time": "2026-12-29 16:26:58"
     },
     {
       "colo": "MSP",
-      "ip": "172.64.146.67",
-      "latency": 87,
+      "ip": "162.159.46.61",
+      "latency": 119,
       "line": "CF",
       "loss": 0,
       "node": "NETCUP",
       "speed": 0,
-      "time": "2026-12-29 06:38:40"
+      "time": "2026-12-29 16:26:58"
     },
     {
       "colo": "MSP",
-      "ip": "104.26.4.103",
-      "latency": 87,
+      "ip": "190.93.247.52",
+      "latency": 119,
       "line": "CF",
       "loss": 0,
       "node": "NETCUP",
       "speed": 0,
-      "time": "2026-12-29 06:38:40"
+      "time": "2026-12-29 16:26:58"
     },
     {
       "colo": "MSP",
-      "ip": "104.16.92.241",
-      "latency": 88,
+      "ip": "162.159.195.199",
+      "latency": 120,
       "line": "CF",
       "loss": 0,
       "node": "NETCUP",
       "speed": 0,
-      "time": "2026-12-29 06:38:40"
+      "time": "2026-12-29 16:26:58"
     },
     {
       "colo": "MSP",
-      "ip": "172.67.158.168",
-      "latency": 88,
+      "ip": "104.16.92.143",
+      "latency": 120,
       "line": "CF",
       "loss": 0,
       "node": "NETCUP",
       "speed": 0,
-      "time": "2026-12-29 06:38:40"
+      "time": "2026-12-29 16:26:58"
     },
     {
       "colo": "MSP",
-      "ip": "104.16.0.54",
-      "latency": 88,
+      "ip": "104.16.92.80",
+      "latency": 120,
       "line": "CF",
       "loss": 0,
       "node": "NETCUP",
       "speed": 0,
-      "time": "2026-12-29 06:38:40"
+      "time": "2026-12-29 16:26:58"
     },
     {
       "colo": "MSP",
-      "ip": "162.159.46.187",
-      "latency": 88,
+      "ip": "162.159.195.35",
+      "latency": 120,
       "line": "CF",
       "loss": 0,
       "node": "NETCUP",
       "speed": 0,
-      "time": "2026-12-29 06:38:40"
+      "time": "2026-12-29 16:26:58"
     },
     {
       "colo": "MSP",
-      "ip": "188.114.99.20",
-      "latency": 89,
+      "ip": "104.26.4.246",
+      "latency": 120,
       "line": "CF",
       "loss": 0,
       "node": "NETCUP",
       "speed": 0,
-      "time": "2026-12-29 06:38:40"
+      "time": "2026-12-29 16:26:58"
     }
   ],
   "ipv6": [
     {
       "colo": "Default",
-      "ip": "2405:8100:65c3:2f55:3cdf:b9ca:bb06:8ed1",
+      "ip": "2803:f800:5597:6c78:802e:6173:e945:6b0f",
       "latency": 0,
       "line": "CF",
       "loss": 0,
       "node": "Diana",
       "speed": 0,
-      "time": "2026-12-29 06:38:40"
+      "time": "2026-12-29 16:26:58"
     },
     {
       "colo": "Default",
-      "ip": "2a06:98c5:1230:4fe8:aaef:5d22:e3c1:cc6c",
+      "ip": "2c0f:f248:baf7:26d3:bb43:578b:1ad6:cf5c",
       "latency": 0,
       "line": "CF",
       "loss": 0,
       "node": "Diana",
       "speed": 0,
-      "time": "2026-12-29 06:38:40"
+      "time": "2026-12-29 16:26:58"
     },
     {
       "colo": "Default",
-      "ip": "2803:f800:3690:170:5fc6:fb0d:5645:2d8d",
+      "ip": "2405:b500:709c:4af1:4029:e7d7:7901:79de",
       "latency": 0,
       "line": "CF",
       "loss": 0,
       "node": "Diana",
       "speed": 0,
-      "time": "2026-12-29 06:38:40"
+      "time": "2026-12-29 16:26:58"
     },
     {
       "colo": "Default",
-      "ip": "2606:4700:7df0:a6a6:a2bb:88:ebf7:a99e",
+      "ip": "2803:f800:5e:348f:34ad:1bbc:17c0:bfa5",
       "latency": 0,
       "line": "CF",
       "loss": 0,
       "node": "Diana",
       "speed": 0,
-      "time": "2026-12-29 06:38:40"
+      "time": "2026-12-29 16:26:58"
     },
     {
       "colo": "Default",
-      "ip": "2a06:98c6:d091:77c0:5a82:348b:a3f1:7bc8",
+      "ip": "2405:8100:77d7:ad92:3e18:cb4c:e979:11aa",
       "latency": 0,
       "line": "CF",
       "loss": 0,
       "node": "Diana",
       "speed": 0,
-      "time": "2026-12-29 06:38:40"
+      "time": "2026-12-29 16:26:58"
     }
   ]
 }
