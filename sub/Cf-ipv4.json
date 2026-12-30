@@ -1,352 +1,352 @@
 [
   {
-    "colo": "DFW",
-    "ip": "141.101.115.75",
-    "latency": 85,
+    "colo": "PDX",
+    "ip": "104.16.140.2",
+    "latency": 72,
     "line": "CF",
     "loss": 0,
     "node": "NETCUP",
     "speed": 0,
-    "time": "2026-12-30 01:49:12"
+    "time": "2026-12-30 10:30:01"
   },
   {
-    "colo": "DFW",
-    "ip": "172.64.146.164",
-    "latency": 87,
+    "colo": "PDX",
+    "ip": "104.16.0.41",
+    "latency": 73,
     "line": "CF",
     "loss": 0,
     "node": "NETCUP",
     "speed": 0,
-    "time": "2026-12-30 01:49:12"
+    "time": "2026-12-30 10:30:01"
   },
   {
-    "colo": "DFW",
-    "ip": "141.101.115.21",
-    "latency": 89,
+    "colo": "PDX",
+    "ip": "104.26.4.233",
+    "latency": 73,
     "line": "CF",
     "loss": 0,
     "node": "NETCUP",
     "speed": 0,
-    "time": "2026-12-30 01:49:12"
+    "time": "2026-12-30 10:30:01"
   },
   {
-    "colo": "DFW",
-    "ip": "162.159.243.192",
-    "latency": 89,
+    "colo": "PDX",
+    "ip": "141.101.115.199",
+    "latency": 73,
     "line": "CF",
     "loss": 0,
     "node": "NETCUP",
     "speed": 0,
-    "time": "2026-12-30 01:49:12"
+    "time": "2026-12-30 10:30:01"
   },
   {
-    "colo": "DFW",
-    "ip": "188.114.97.243",
-    "latency": 89,
+    "colo": "PDX",
+    "ip": "8.6.112.52",
+    "latency": 74,
     "line": "CF",
     "loss": 0,
     "node": "NETCUP",
     "speed": 0,
-    "time": "2026-12-30 01:49:12"
+    "time": "2026-12-30 10:30:01"
   },
   {
-    "colo": "DFW",
-    "ip": "190.93.245.174",
-    "latency": 89,
+    "colo": "PDX",
+    "ip": "104.16.148.29",
+    "latency": 74,
     "line": "CF",
     "loss": 0,
     "node": "NETCUP",
     "speed": 0,
-    "time": "2026-12-30 01:49:12"
+    "time": "2026-12-30 10:30:01"
   },
   {
-    "colo": "DFW",
-    "ip": "104.16.92.86",
-    "latency": 90,
+    "colo": "PDX",
+    "ip": "104.26.4.77",
+    "latency": 74,
     "line": "CF",
     "loss": 0,
     "node": "NETCUP",
     "speed": 0,
-    "time": "2026-12-30 01:49:12"
+    "time": "2026-12-30 10:30:01"
   },
   {
-    "colo": "DFW",
-    "ip": "104.17.121.58",
-    "latency": 90,
+    "colo": "PDX",
+    "ip": "104.18.79.33",
+    "latency": 75,
     "line": "CF",
     "loss": 0,
     "node": "NETCUP",
     "speed": 0,
-    "time": "2026-12-30 01:49:12"
+    "time": "2026-12-30 10:30:01"
   },
   {
-    "colo": "DFW",
-    "ip": "141.101.115.90",
-    "latency": 90,
+    "colo": "PDX",
+    "ip": "172.67.69.154",
+    "latency": 75,
     "line": "CF",
     "loss": 0,
     "node": "NETCUP",
     "speed": 0,
-    "time": "2026-12-30 01:49:12"
+    "time": "2026-12-30 10:30:01"
   },
   {
-    "colo": "DFW",
-    "ip": "104.26.4.222",
-    "latency": 90,
+    "colo": "PDX",
+    "ip": "172.66.147.61",
+    "latency": 76,
     "line": "CF",
     "loss": 0,
     "node": "NETCUP",
     "speed": 0,
-    "time": "2026-12-30 01:49:12"
+    "time": "2026-12-30 10:30:01"
   },
   {
-    "colo": "DFW",
-    "ip": "141.101.115.173",
-    "latency": 90,
+    "colo": "PDX",
+    "ip": "104.26.4.45",
+    "latency": 76,
     "line": "CF",
     "loss": 0,
     "node": "NETCUP",
     "speed": 0,
-    "time": "2026-12-30 01:49:12"
+    "time": "2026-12-30 10:30:01"
   },
   {
-    "colo": "DFW",
-    "ip": "104.17.222.54",
-    "latency": 91,
+    "colo": "PDX",
+    "ip": "162.159.193.13",
+    "latency": 76,
     "line": "CF",
     "loss": 0,
     "node": "NETCUP",
     "speed": 0,
-    "time": "2026-12-30 01:49:12"
+    "time": "2026-12-30 10:30:01"
   },
   {
-    "colo": "DFW",
-    "ip": "104.26.4.107",
-    "latency": 91,
+    "colo": "PDX",
+    "ip": "190.93.247.214",
+    "latency": 76,
     "line": "CF",
     "loss": 0,
     "node": "NETCUP",
     "speed": 0,
-    "time": "2026-12-30 01:49:12"
+    "time": "2026-12-30 10:30:01"
   },
   {
-    "colo": "DFW",
-    "ip": "172.67.158.25",
-    "latency": 91,
+    "colo": "PDX",
+    "ip": "104.16.92.13",
+    "latency": 76,
     "line": "CF",
     "loss": 0,
     "node": "NETCUP",
     "speed": 0,
-    "time": "2026-12-30 01:49:12"
+    "time": "2026-12-30 10:30:01"
   },
   {
-    "colo": "DFW",
-    "ip": "104.17.148.175",
-    "latency": 91,
+    "colo": "PDX",
+    "ip": "104.17.222.93",
+    "latency": 77,
     "line": "CF",
     "loss": 0,
     "node": "NETCUP",
     "speed": 0,
-    "time": "2026-12-30 01:49:12"
+    "time": "2026-12-30 10:30:01"
   },
   {
-    "colo": "DFW",
-    "ip": "104.16.148.206",
-    "latency": 92,
+    "colo": "PDX",
+    "ip": "104.16.92.173",
+    "latency": 77,
     "line": "CF",
     "loss": 0,
     "node": "NETCUP",
     "speed": 0,
-    "time": "2026-12-30 01:49:12"
+    "time": "2026-12-30 10:30:01"
   },
   {
-    "colo": "DFW",
-    "ip": "162.159.243.59",
-    "latency": 92,
+    "colo": "PDX",
+    "ip": "104.17.121.102",
+    "latency": 77,
     "line": "CF",
     "loss": 0,
     "node": "NETCUP",
     "speed": 0,
-    "time": "2026-12-30 01:49:12"
+    "time": "2026-12-30 10:30:01"
   },
   {
-    "colo": "DFW",
-    "ip": "172.67.158.253",
-    "latency": 92,
+    "colo": "SEA",
+    "ip": "162.159.243.130",
+    "latency": 77,
     "line": "CF",
     "loss": 0,
     "node": "NETCUP",
     "speed": 0,
-    "time": "2026-12-30 01:49:12"
+    "time": "2026-12-30 10:30:01"
   },
   {
-    "colo": "DFW",
-    "ip": "190.93.247.159",
-    "latency": 92,
+    "colo": "PDX",
+    "ip": "104.17.148.157",
+    "latency": 78,
     "line": "CF",
     "loss": 0,
     "node": "NETCUP",
     "speed": 0,
-    "time": "2026-12-30 01:49:12"
+    "time": "2026-12-30 10:30:01"
   },
   {
-    "colo": "DFW",
-    "ip": "104.16.92.134",
-    "latency": 92,
+    "colo": "PDX",
+    "ip": "172.64.146.95",
+    "latency": 78,
     "line": "CF",
     "loss": 0,
     "node": "NETCUP",
     "speed": 0,
-    "time": "2026-12-30 01:49:12"
+    "time": "2026-12-30 10:30:01"
   },
   {
-    "colo": "DFW",
-    "ip": "162.159.193.253",
-    "latency": 92,
+    "colo": "PDX",
+    "ip": "104.19.220.175",
+    "latency": 78,
     "line": "CF",
     "loss": 0,
     "node": "NETCUP",
     "speed": 0,
-    "time": "2026-12-30 01:49:12"
+    "time": "2026-12-30 10:30:01"
   },
   {
-    "colo": "DFW",
-    "ip": "104.17.222.212",
-    "latency": 92,
+    "colo": "PDX",
+    "ip": "172.67.69.238",
+    "latency": 78,
     "line": "CF",
     "loss": 0,
     "node": "NETCUP",
     "speed": 0,
-    "time": "2026-12-30 01:49:12"
+    "time": "2026-12-30 10:30:01"
   },
   {
-    "colo": "DFW",
-    "ip": "104.17.222.226",
-    "latency": 92,
+    "colo": "PDX",
+    "ip": "172.66.147.100",
+    "latency": 79,
     "line": "CF",
     "loss": 0,
     "node": "NETCUP",
     "speed": 0,
-    "time": "2026-12-30 01:49:12"
+    "time": "2026-12-30 10:30:01"
   },
   {
-    "colo": "DFW",
-    "ip": "104.16.140.131",
-    "latency": 93,
+    "colo": "PDX",
+    "ip": "104.20.29.31",
+    "latency": 79,
     "line": "CF",
     "loss": 0,
     "node": "NETCUP",
     "speed": 0,
-    "time": "2026-12-30 01:49:12"
+    "time": "2026-12-30 10:30:01"
   },
   {
-    "colo": "DFW",
-    "ip": "188.114.99.182",
-    "latency": 93,
+    "colo": "PDX",
+    "ip": "104.17.121.177",
+    "latency": 79,
     "line": "CF",
     "loss": 0,
     "node": "NETCUP",
     "speed": 0,
-    "time": "2026-12-30 01:49:12"
+    "time": "2026-12-30 10:30:01"
   },
   {
-    "colo": "DFW",
-    "ip": "104.17.121.113",
-    "latency": 93,
+    "colo": "PDX",
+    "ip": "162.159.195.228",
+    "latency": 79,
     "line": "CF",
     "loss": 0,
     "node": "NETCUP",
     "speed": 0,
-    "time": "2026-12-30 01:49:12"
+    "time": "2026-12-30 10:30:01"
   },
   {
-    "colo": "DFW",
-    "ip": "172.66.147.132",
-    "latency": 93,
+    "colo": "PDX",
+    "ip": "162.159.193.188",
+    "latency": 79,
     "line": "CF",
     "loss": 0,
     "node": "NETCUP",
     "speed": 0,
-    "time": "2026-12-30 01:49:12"
+    "time": "2026-12-30 10:30:01"
   },
   {
-    "colo": "DFW",
-    "ip": "172.66.147.249",
-    "latency": 93,
+    "colo": "PDX",
+    "ip": "162.159.46.150",
+    "latency": 80,
     "line": "CF",
     "loss": 0,
     "node": "NETCUP",
     "speed": 0,
-    "time": "2026-12-30 01:49:12"
+    "time": "2026-12-30 10:30:01"
   },
   {
-    "colo": "DFW",
-    "ip": "172.67.158.137",
-    "latency": 93,
+    "colo": "PDX",
+    "ip": "172.67.158.179",
+    "latency": 80,
     "line": "CF",
     "loss": 0,
     "node": "NETCUP",
     "speed": 0,
-    "time": "2026-12-30 01:49:12"
+    "time": "2026-12-30 10:30:01"
   },
   {
-    "colo": "DFW",
-    "ip": "162.159.193.186",
-    "latency": 93,
+    "colo": "PDX",
+    "ip": "104.16.0.4",
+    "latency": 81,
     "line": "CF",
     "loss": 0,
     "node": "NETCUP",
     "speed": 0,
-    "time": "2026-12-30 01:49:12"
+    "time": "2026-12-30 10:30:01"
   },
   {
-    "colo": "DFW",
-    "ip": "104.17.121.155",
-    "latency": 93,
+    "colo": "PDX",
+    "ip": "104.17.148.55",
+    "latency": 81,
     "line": "CF",
     "loss": 0,
     "node": "NETCUP",
     "speed": 0,
-    "time": "2026-12-30 01:49:12"
+    "time": "2026-12-30 10:30:01"
   },
   {
-    "colo": "DFW",
-    "ip": "104.17.121.114",
-    "latency": 93,
+    "colo": "PDX",
+    "ip": "104.20.29.199",
+    "latency": 81,
     "line": "CF",
     "loss": 0,
     "node": "NETCUP",
     "speed": 0,
-    "time": "2026-12-30 01:49:12"
+    "time": "2026-12-30 10:30:01"
   },
   {
-    "colo": "DFW",
-    "ip": "172.66.147.86",
-    "latency": 93,
+    "colo": "PDX",
+    "ip": "190.93.245.152",
+    "latency": 81,
     "line": "CF",
     "loss": 0,
     "node": "NETCUP",
     "speed": 0,
-    "time": "2026-12-30 01:49:12"
+    "time": "2026-12-30 10:30:01"
   },
   {
-    "colo": "DFW",
-    "ip": "190.93.245.117",
-    "latency": 93,
+    "colo": "PDX",
+    "ip": "104.16.140.151",
+    "latency": 81,
     "line": "CF",
     "loss": 0,
     "node": "NETCUP",
     "speed": 0,
-    "time": "2026-12-30 01:49:12"
+    "time": "2026-12-30 10:30:01"
   },
   {
-    "colo": "DFW",
-    "ip": "190.93.247.223",
-    "latency": 94,
+    "colo": "PDX",
+    "ip": "190.93.247.205",
+    "latency": 82,
     "line": "CF",
     "loss": 0,
     "node": "NETCUP",
     "speed": 0,
-    "time": "2026-12-30 01:49:12"
+    "time": "2026-12-30 10:30:01"
   }
 ]
