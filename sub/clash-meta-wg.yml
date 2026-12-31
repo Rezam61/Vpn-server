@@ -1,5 +1,5 @@
 # Generated configs for clash-meta with WireGuard proxies that have amnezia v2 parameters.
-# Time is: 2026-12-31T12:53:04.155888
+# Time is: 2026-12-31T20:24:51.534331
 
 mixed-port: 7890
 ipv6: false
@@ -67,11 +67,11 @@ warp-dialer-common: &warp-dialer-common
   type: wireguard
   ip: 172.16.0.2/32
   ip-version: ipv4
-  private-key: 6O/wjffre5c5JnDmttoCyyg5ILjsVT8yZMiY5cGTuks=
+  private-key: qAWj/U8epKOXJbFm3CbPfursr+mARndttLev/vuYKWo=
   public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
   allowed-ips:
     - 0.0.0.0/0
-  reserved: cGLB
+  reserved: Ww6E
   udp: true
   mtu: 1280
   amnezia-wg-option:
@@ -90,11 +90,11 @@ warp-entry-common: &warp-entry-common
   type: wireguard
   ip: 172.16.0.3/32
   ip-version: ipv4
-  private-key: 4P4wGEI/sAodreCvPQNr7pRftkmHmNC8AsmiwHv3IlM=
+  private-key: gMlGeTk9NAkOBrGpRv50QL409nTThi6KY1kq3rQXlkE=
   public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
   allowed-ips:
     - 0.0.0.0/0
-  reserved: 1QuH
+  reserved: Evl8
   udp: true
   mtu: 1120
 
@@ -114,57 +114,57 @@ masque-common: &masque-common
 proxies:
   - name: IR-DIALER-01
     <<: *warp-dialer-common
-    server: 188.114.97.207
-    port: 8319
+    server: 188.114.97.249
+    port: 500
 
   - name: EU-ENTRY-01
     <<: *warp-entry-common
-    server: 188.114.97.250
-    port: 859
+    server: 188.114.97.28
+    port: 946
     dialer-proxy: IR-DIALER-01
 
   - name: IR-DIALER-02
     <<: *warp-dialer-common
-    server: 8.6.112.177
-    port: 943
+    server: 8.6.112.7
+    port: 8854
 
   - name: EU-ENTRY-02
     <<: *warp-entry-common
-    server: 8.6.112.249
-    port: 943
+    server: 188.114.97.118
+    port: 3138
     dialer-proxy: IR-DIALER-02
 
   - name: IR-DIALER-03
     <<: *warp-dialer-common
-    server: 188.114.97.111
-    port: 928
+    server: 188.114.97.114
+    port: 2371
 
   - name: EU-ENTRY-03
     <<: *warp-entry-common
-    server: 8.6.112.114
-    port: 2408
+    server: 8.6.112.214
+    port: 2506
     dialer-proxy: IR-DIALER-03
 
   - name: IR-DIALER-04
     <<: *warp-dialer-common
-    server: 188.114.97.4
-    port: 939
+    server: 8.6.112.202
+    port: 859
 
   - name: EU-ENTRY-04
     <<: *warp-entry-common
-    server: 8.6.112.88
-    port: 5956
+    server: 188.114.97.167
+    port: 968
     dialer-proxy: IR-DIALER-04
 
   - name: IR-DIALER-05
     <<: *warp-dialer-common
-    server: 188.114.97.149
-    port: 1843
+    server: 8.6.112.174
+    port: 955
 
   - name: EU-ENTRY-05
     <<: *warp-entry-common
-    server: 8.6.112.221
-    port: 4233
+    server: 188.114.97.253
+    port: 864
     dialer-proxy: IR-DIALER-05
 
   - name: MASQUE
