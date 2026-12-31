@@ -53,22 +53,22 @@
       "mtu": 1300,
       "peers": [
         {
-          "address": "188.114.97.131",
+          "address": "188.114.97.32",
           "allowed_ips": [
             "0.0.0.0/0",
             "::/0"
           ],
           "persistent_keepalive_interval": 25,
-          "port": 7281,
+          "port": 878,
           "public_key": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=",
           "reserved": [
-            81,
-            8,
-            67
+            246,
+            218,
+            46
           ]
         }
       ],
-      "private_key": "+CQf4P+G6mUNTO2YYt8FvRLd1gL4/zM3mrXAUbHl7Ek=",
+      "private_key": "kFxTMvyRVoIdAc9bXKGnXTpRifuo2oxWYsTgwfXlRVM=",
       "tag": "\ud83c\uddee\ud83c\uddf7Iran",
       "type": "wireguard",
       "workers": 2
@@ -82,22 +82,22 @@
       "mtu": 1300,
       "peers": [
         {
-          "address": "188.114.97.235",
+          "address": "188.114.97.39",
           "allowed_ips": [
             "0.0.0.0/0",
             "::/0"
           ],
           "persistent_keepalive_interval": 25,
-          "port": 854,
+          "port": 890,
           "public_key": "bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=",
           "reserved": [
-            67,
-            194,
-            239
+            233,
+            207,
+            167
           ]
         }
       ],
-      "private_key": "QFf3rCT42Vi2ltvkis+84B8g9MhGF4uhwR9CjnRmmmg=",
+      "private_key": "uLdkSQg7WeGOQWb63qM8oGEhMRk4fvXOpXKa5oBzqnw=",
       "tag": "\ud83c\uddea\ud83c\uddfaEurope",
       "type": "wireguard",
       "workers": 2
